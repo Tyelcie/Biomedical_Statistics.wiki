@@ -4,8 +4,6 @@
 
 [R语言学习起来太费劲？那是你没找对领路人（Geek伪装指南）](http://mp.weixin.qq.com/s/j4iuUId70N7Aew7nzOCajA) - 2016-11-22
 
-[R语言作Circos图之进阶篇：圈圈套圈圈的法门](http://mp.weixin.qq.com/s/Lc8wglacDJ53GJmMKRxfcw) - 2017-01-05
-
 [一文搞定神秘热图的读与做,超详细！](https://mp.weixin.qq.com/s/udqzs_8iuvBr0yJlw5a8Dg) - 2017-05-14
 
 [怎样把复杂的数据变简单？用R语言做主成分分析呗](https://mp.weixin.qq.com/s/v_LnztcW4N_3Q8Vz_1YpvQ) - 2017-05-29
